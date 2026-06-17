@@ -1,0 +1,6 @@
+@Lms.NotificationService_HostAddress = http://localhost:5108
+
+GET {{Lms.NotificationService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

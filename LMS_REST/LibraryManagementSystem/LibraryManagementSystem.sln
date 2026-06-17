@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35219.272
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LibraryManagementSystem", "LibraryManagementSystem\LibraryManagementSystem.csproj", "{0FD8D4AF-67AC-420D-ACEF-D9673F1E0E54}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lms.BookService", "Lms.BookService\Lms.BookService.csproj", "{03CD5A3D-2396-4EB5-9A63-0E61FC11C34C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lms.UserService", "Lms.UserService\Lms.UserService.csproj", "{840C2A59-A8D8-4DA3-A0C2-C795D0527747}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lms.LoanService", "Lms.LoanService\Lms.LoanService.csproj", "{EC331561-6F86-4669-8FC0-4ACD709C5FBB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lms.NotificationService", "Lms.NotificationService\Lms.NotificationService.csproj", "{4EA95933-53BE-4CD1-8EB8-544EE3D64B45}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lms.APIGateway", "Lms.APIGateway\Lms.APIGateway.csproj", "{F0ECFDE6-0D44-4963-AED1-00BD0738E70D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0FD8D4AF-67AC-420D-ACEF-D9673F1E0E54}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0FD8D4AF-67AC-420D-ACEF-D9673F1E0E54}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0FD8D4AF-67AC-420D-ACEF-D9673F1E0E54}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0FD8D4AF-67AC-420D-ACEF-D9673F1E0E54}.Release|Any CPU.Build.0 = Release|Any CPU
+		{03CD5A3D-2396-4EB5-9A63-0E61FC11C34C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{03CD5A3D-2396-4EB5-9A63-0E61FC11C34C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{03CD5A3D-2396-4EB5-9A63-0E61FC11C34C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{03CD5A3D-2396-4EB5-9A63-0E61FC11C34C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{840C2A59-A8D8-4DA3-A0C2-C795D0527747}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{840C2A59-A8D8-4DA3-A0C2-C795D0527747}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{840C2A59-A8D8-4DA3-A0C2-C795D0527747}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{840C2A59-A8D8-4DA3-A0C2-C795D0527747}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EC331561-6F86-4669-8FC0-4ACD709C5FBB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EC331561-6F86-4669-8FC0-4ACD709C5FBB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EC331561-6F86-4669-8FC0-4ACD709C5FBB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EC331561-6F86-4669-8FC0-4ACD709C5FBB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4EA95933-53BE-4CD1-8EB8-544EE3D64B45}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4EA95933-53BE-4CD1-8EB8-544EE3D64B45}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4EA95933-53BE-4CD1-8EB8-544EE3D64B45}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4EA95933-53BE-4CD1-8EB8-544EE3D64B45}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F0ECFDE6-0D44-4963-AED1-00BD0738E70D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F0ECFDE6-0D44-4963-AED1-00BD0738E70D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F0ECFDE6-0D44-4963-AED1-00BD0738E70D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F0ECFDE6-0D44-4963-AED1-00BD0738E70D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A77B7F2D-2DFB-4CE9-A5DC-CACE026A1F24}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,73 @@
+syntax = "proto3";
+
+option csharp_namespace = "BookService";
+
+service BookService {
+    // Get a book by ID
+    rpc GetBook (GetBookRequest) returns (GetBookResponse);
+
+    // Add a new book
+    rpc AddBook (AddBookRequest) returns (AddBookResponse);
+
+    // Update an existing book
+    rpc UpdateBook (UpdateBookRequest) returns (UpdateBookResponse);
+
+    // Delete a book by ID
+    rpc DeleteBook (DeleteBookRequest) returns (DeleteBookResponse);
+}
+
+// Book message
+message Book {
+    int32 id = 1;
+    string title = 2;
+    string author = 3;
+    string isbn = 4;
+    int32 published_year = 5;
+    string genre = 6;
+    bool is_available = 7;
+    string created_at = 8;
+    string updated_at = 9;
+}
+
+// Request and Response for GetBook
+message GetBookRequest {
+    int32 id = 1; // Book ID
+}
+message GetBookResponse {
+    Book book = 1; // The retrieved book
+}
+
+// Request and Response for AddBook
+message AddBookRequest {
+    string title = 1;
+    string author = 2;
+    string isbn = 3;
+    int32 published_year = 4;
+    string genre = 5;
+    bool is_available = 6;
+}
+message AddBookResponse {
+    Book book = 1; // The added book with generated fields like ID, created_at, etc.
+}
+
+// Request and Response for UpdateBook
+message UpdateBookRequest {
+    int32 id = 1; // ID of the book to update
+    string title = 2;
+    string author = 3;
+    string isbn = 4;
+    int32 published_year = 5;
+    string genre = 6;
+    bool is_available = 7;
+}
+message UpdateBookResponse {
+    Book book = 1; // The updated book
+}
+
+// Request and Response for DeleteBook
+message DeleteBookRequest {
+    int32 id = 1; // ID of the book to delete
+}
+message DeleteBookResponse {
+    bool success = 1; // Indicates if the deletion was successful
+}

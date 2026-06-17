@@ -1,0 +1,6 @@
+@Lms.LoanService_HostAddress = http://localhost:5042
+
+GET {{Lms.LoanService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
